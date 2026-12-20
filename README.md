@@ -1,39 +1,39 @@
+# Hi, I'm Grigorii Boikov
 
-# Hello, my name is Grigorii!
+Full-stack web developer based in Buenos Aires, Argentina. For 6+ years I have been building fast, maintainable websites and web apps for clients in the US and Australia, taking each one from the Figma design to the production server.
 
----
-
-### :man_technologist: About me:
-
-Hi<img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30px">. I’m a Full-Stack Developer with 6+ years of experience crafting fast, clean, and highly performant websites—from static landing pages to complex PHP-driven web apps and custom WordPress solutions. I specialize in hand-coded, semantic front-end markup paired with efficient back-end logic in PHP, always prioritizing speed, maintainability, and user experience.
-
-My WordPress expertise includes building custom WooCommerce stores, developing tailored plugins, and leveraging Elementor and ACF to create flexible, client-friendly sites—all while maintaining top-tier performance through asset optimization, lean code, and modern best practices. Whether it’s a lightweight marketing site or a scalable e-commerce platform, I deliver robust, SEO-friendly solutions without unnecessary bloat.
+Recently I have also been working on **AI safety evaluations of coding agents**. I test whether autonomous agents respect boundaries such as locked files and permissions.
 
 <p align="center">
- <img width="600" src="assets/github-snake.svg" alt="snake"/>
+  <img width="600" src="assets/github-snake.svg" alt="snake"/>
 </p>
 
-- :telescope: Full Stack Developer
+## What I do
 
-- :seedling: PHP / MySQL
+- **WordPress**: custom themes and child themes, Elementor Pro, ACF Pro, Dynamic Content for Elementor, WooCommerce stores, WPML multilingual sites, WP All Import catalogs, custom plugins, Yoast and GTM setup.
+- **Front-end**: Vue 3 / Nuxt 3, React / Next.js, Vite, vanilla JavaScript and jQuery, SCSS, Swiper and Lenis animations. Pixel-accurate builds from Figma, desktop-first with mobile checks.
+- **Back-end**: PHP, MySQL, form handling and mailers, payment integrations (Stripe, bank acquiring), Google APIs.
+- **E-commerce**: Shopify store setup and theme customization, WooCommerce.
+- **Performance and servers**: LCP and PageSpeed optimization, fixing 502/503/504 errors, malware cleanup, Linux servers with ISPmanager and Docker, Nginx/Apache, site and domain migrations, DNS, SSL and domain email.
+- **Other**: Joomla and MODX sites, Flutter/Dart mobile app, Python automation and trading bots.
 
-- :zap: Responsive & Performant Front-End (HTML, CSS, JavaScript)
+## Tech stack
 
-- :mailbox: Contact me: [![Telegram Badge](https://img.shields.io/badge/-grigoryboykov-blue?style=flat&logo=Telegram&logoColor=white)](https://t.me/grigoryboykov) [![Gmail Badge](https://img.shields.io/badge/-mail-red?style=flat&logo=Gmail&logoColor=white)](mailto:grigory.ip@mail.ru)
+<p>
+  <img src="https://skillicons.dev/icons?i=wordpress,php,mysql,html,css,sass,js,jquery,vue,nuxtjs,react,nextjs,vite&perline=13" alt="Web stack" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,docker,linux,nginx,apache,flutter,dart,figma,git,github&perline=13" alt="Tools" />
+</p>
 
----
+## Featured projects
 
-### 💻 Technologies:
+| Project | What it is | Stack |
+|---|---|---|
+| [circumeval-replication](https://github.com/GrigoryBoykov/circumeval-replication) | Open Docker harness that tests whether coding agents work around a locked file when the bug is inside it. A replication of CircumEval on Claude 5.5 agents, with 0 circumventions in 39 runs. | Python, Docker, Bash |
+| [davidsondetail-website](https://github.com/GrigoryBoykov/davidsondetail-website) | Marketing site for a car detailing studio on Hilton Head Island, SC, with online booking and a contact form. | Nuxt 3, Vue 3, PHP |
+| [shortstopty-landing](https://github.com/GrigoryBoykov/shortstopty-landing) | Hiring landing page with an application form that uploads candidate videos to Google Drive. | Nuxt 3, PHP, Google Drive API |
 
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="git" alt="git" width="40" height="40"/>&nbsp
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="html5" alt="html5" width="40" height="40"/>&nbsp
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg" title="css" alt="css" width="40" height="40"/>&nbsp
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="javascript" alt="javascript" width="40" height="40"/>&nbsp
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg" title="reactjs" alt="reactjs" width="40" height="40"/>&nbsp
-  <img src="https://github.com/devicons/devicon/blob/master/icons/sass/sass-original.svg" title="sass/scss" alt="sass/scss" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/webpack/webpack-original.svg" title="webpack" alt="webpack" width="40" height="40"/>&nbsp;
-   <img src="https://github.com/devicons/devicon/blob/master/icons/gulp/gulp-plain.svg" title="gulp" alt="gulp" width="40" height="40"/>&nbsp;
-</div>
+## Contact
 
-
+[![Telegram Badge](https://img.shields.io/badge/-grigoryboykov-blue?style=flat&logo=Telegram&logoColor=white)](https://t.me/grigoryboykov) [![Gmail Badge](https://img.shields.io/badge/-mail-red?style=flat&logo=Gmail&logoColor=white)](mailto:grigory.ip@mail.ru)
