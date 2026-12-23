@@ -32,15 +32,6 @@ I'm a senior full-stack web developer with 4+ years of experience. I build websi
       <p><a href="https://shortstopty.com"><b>Live site</b></a> · <a href="https://github.com/GrigoryBoykov/shortstopty-landing">Code</a></p>
     </td>
   </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <a href="https://github.com/GrigoryBoykov/circumeval-replication"><img src="./assets/projects/circumeval.webp" width="100%" alt="0 of 39 agent runs got around the locked file"></a>
-      <h3>CircumEval replication</h3>
-      <p>Open test harness that checks whether AI coding agents work around a locked file when the bug is inside it.</p>
-      <p><code>Python</code> <code>Docker</code> <code>Bash</code></p>
-      <p><a href="https://github.com/GrigoryBoykov/circumeval-replication"><b>Code and results</b></a></p>
-    </td>
-  </tr>
 </table>
 
 ## What I do
