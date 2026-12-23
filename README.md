@@ -5,13 +5,13 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg">
-  <img src="./assets/typing-light.svg" width="100%" alt="WordPress and WooCommerce sites. Vue, Nuxt, React and Next.js front-ends. Pixel-accurate builds from Figma. Speed fixes, migrations and servers.">
+  <img src="./assets/typing-light.svg" width="100%" alt="WordPress and WooCommerce sites. Vue, Nuxt, React and Next.js front-ends. Website and app design in Figma. Speed fixes, migrations and servers.">
 </picture>
 
-I'm a senior full-stack web developer with 4+ years of experience. I build websites, online stores and landing pages for clients in the US and Australia, and take each one from the Figma design to the live server.
+I'm a senior full-stack web developer with 4+ years of experience. I build websites, online stores and landing pages for clients in the US and Australia, and take each one from the Figma design to the live server. I'm also a senior designer and create website and app layouts in Figma.
 
 <a href="https://t.me/grigoryboykov"><img src="./assets/btn-telegram.svg" height="44" alt="Message me on Telegram"></a>
-<a href="mailto:grigory.ip@mail.ru"><img src="./assets/btn-email.svg" height="44" alt="Email me"></a>
+<a href="mailto:grigory.720li@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email me"></a>
 
 ## Selected work
 
@@ -50,6 +50,7 @@ I'm a senior full-stack web developer with 4+ years of experience. I build websi
 - **Back-end:** PHP, Laravel, MySQL, REST APIs, payments and forms.
 - **Shopify:** store setup and theme customization.
 - **Speed and servers:** PageSpeed work, 5xx errors, malware cleanup, migrations, DNS and SSL.
+- **Design:** website and app layouts in Figma, from the first draft to a file ready for development.
 
 <details>
 <summary><b>Full tech stack</b></summary>

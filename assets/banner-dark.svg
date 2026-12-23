@@ -5,7 +5,7 @@
 .t{font:600 28px G,Arial,sans-serif;fill:#0B1F3A}
 .d{animation:d 1.5s cubic-bezier(.3,0,.1,1) .5s both}
 .s{animation:s .35s ease-out 1.9s both}
-@keyframes d{from{transform:translate(190px,-104px) rotate(5deg)}to{transform:none}}
+@keyframes d{from{transform:translate(240px,-104px) rotate(5deg)}to{transform:none}}
 @keyframes s{from{opacity:0}to{opacity:1}}
 .d{transform-origin:380px 390px}
 @media(prefers-reduced-motion:reduce){.d,.s{animation:none}}
@@ -14,7 +14,7 @@
 <g clip-path="url(#r)"><rect width="1280" height="440" fill="#0C1E38"/>
 <g stroke="#17304F" stroke-width="1.5"><path d="M64 0V440"/><path d="M128 0V440"/><path d="M192 0V440"/><path d="M256 0V440"/><path d="M320 0V440"/><path d="M384 0V440"/><path d="M448 0V440"/><path d="M512 0V440"/><path d="M576 0V440"/><path d="M640 0V440"/><path d="M704 0V440"/><path d="M768 0V440"/><path d="M832 0V440"/><path d="M896 0V440"/><path d="M960 0V440"/><path d="M1024 0V440"/><path d="M1088 0V440"/><path d="M1152 0V440"/><path d="M1216 0V440"/></g>
 <text class="n" x="52" y="176">Grigorii</text>
-<g class="m"><text x="64" y="262">4+ years</text><text x="64" y="299">WordPress, PHP</text><text x="64" y="336">Vue, Nuxt, React</text><text x="64" y="373">Figma to live site</text></g>
+<g class="m"><text x="64" y="262">4+ years</text><text x="64" y="299">WordPress, PHP</text><text x="64" y="336">Vue, Nuxt, React</text><text x="64" y="373">UI design in Figma</text></g>
 <g class="d"><rect x="380" y="218" width="568" height="172" fill="#0C1E38" fill-opacity=".72"/><text class="n" x="392" y="364">Boikov</text>
 <rect x="380" y="218" width="568" height="172" fill="none" stroke="#FF5A1F" stroke-width="3"/><rect x="374" y="212" width="12" height="12" fill="#0C1E38" stroke="#FF5A1F" stroke-width="3"/><rect x="942" y="212" width="12" height="12" fill="#0C1E38" stroke="#FF5A1F" stroke-width="3"/><rect x="374" y="384" width="12" height="12" fill="#0C1E38" stroke="#FF5A1F" stroke-width="3"/><rect x="942" y="384" width="12" height="12" fill="#0C1E38" stroke="#FF5A1F" stroke-width="3"/>
 <path d="M1000 398l12 38 9-16 18-5z" transform="translate(-50 -38)" fill="#FF5A1F" stroke="#0C1E38" stroke-width="2.5" stroke-linejoin="round"/></g>
