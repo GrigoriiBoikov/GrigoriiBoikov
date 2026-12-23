@@ -47,7 +47,7 @@ I work mostly with WordPress, Shopify, PHP, Vue, Nuxt and React.
     <td width="50%" valign="top">
       <a href="https://github.com/GrigoriiBoikov/solmira-shopify"><img src="./assets/projects/solmira.webp" width="100%" alt="Solmira online store on desktop and mobile"></a>
       <h3>Solmira</h3>
-      <p>My own jewelry store in Spain, with a second-set discount, a cart upsell and custom theme sections.</p>
+      <p>My own jewelry store in Spain, with a custom home page, product pages and theme sections.</p>
       <p><code>Shopify</code> <code>Liquid</code> <code>JavaScript</code> <code>CSS</code></p>
       <p><a href="https://github.com/GrigoriiBoikov/solmira-shopify"><b>Screenshots and code</b></a></p>
     </td>
