@@ -5,10 +5,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg">
-  <img src="./assets/typing-light.svg" width="100%" alt="WordPress and WooCommerce sites. Vue, Nuxt, React and Next.js front-ends. Website and app design in Figma. Speed fixes, migrations and servers.">
+  <img src="./assets/typing-light.svg" width="100%" alt="WordPress and WooCommerce sites. Vue, Nuxt, React and Next.js front-ends. Website and app design in Figma. Bug fixes, speed and servers.">
 </picture>
 
-I'm a senior full-stack web developer with 4+ years of experience. I build websites, online stores and landing pages for clients in the US and Australia, and take each one from the Figma design to the live server. I'm also a senior designer and create website and app layouts in Figma.
+I'm a senior full-stack web developer with 4+ years of experience. I build websites, online stores and landing pages for clients all over the world, and take each one from the Figma design to the live server. I also fix bugs on existing websites and servers. I'm also a senior designer and create website and app layouts in Figma.
 
 <a href="https://t.me/grigoryboykov"><img src="./assets/btn-telegram.svg" height="44" alt="Message me on Telegram"></a>
 <a href="mailto:grigory.720li@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email me"></a>
@@ -40,7 +40,8 @@ I'm a senior full-stack web developer with 4+ years of experience. I build websi
 - **Front-end:** Vue, Nuxt, React and Next.js, with smooth animation and layouts that match the Figma file.
 - **Back-end:** PHP, Laravel, MySQL, REST APIs, payments and forms.
 - **Shopify:** store setup and theme customization.
-- **Speed and servers:** PageSpeed work, 5xx errors, malware cleanup, migrations, DNS and SSL.
+- **Bug fixes:** broken layouts, forms, payments, plugin conflicts, 5xx errors and hacked sites.
+- **Speed and servers:** PageSpeed work, server setup, migrations, domains, DNS, SSL and email.
 - **Design:** website and app layouts in Figma, from the first draft to a file ready for development.
 
 <details>
