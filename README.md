@@ -60,6 +60,22 @@ I work mostly with WordPress, PHP, Vue, Nuxt and React.
       <p><code>WordPress</code> <code>Elementor</code> <code>WooCommerce</code> <code>PHP</code></p>
       <p><a href="https://github.com/GrigoriiBoikov/techvet-elementor"><b>Screenshots and code</b></a></p>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/GrigoriiBoikov/building-solutions-wordpress"><img src="./assets/projects/building-solutions.webp" width="100%" alt="Building Solutions website on desktop and mobile"></a>
+      <h3>Building Solutions</h3>
+      <p>Website for a house construction and renovation company, with a project portfolio and price lists.</p>
+      <p><code>WordPress</code> <code>ACF</code> <code>PHP</code> <code>JavaScript</code></p>
+      <p><a href="https://github.com/GrigoriiBoikov/building-solutions-wordpress"><b>Screenshots and code</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/GrigoriiBoikov/friendly-center-wordpress"><img src="./assets/projects/friendly-center.webp" width="100%" alt="Friendly Center website on desktop and mobile"></a>
+      <h3>Friendly Center</h3>
+      <p>Website for a family inclusive center. Requests from the forms go straight to the CRM.</p>
+      <p><code>WordPress</code> <code>PHP</code> <code>JavaScript</code> <code>Figma design</code></p>
+      <p><a href="https://github.com/GrigoriiBoikov/friendly-center-wordpress"><b>Screenshots and code</b></a></p>
+    </td>
   </tr>
 </table>
 
