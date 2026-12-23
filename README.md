@@ -12,7 +12,7 @@ I'm Grigorii, a senior full-stack web developer and designer based in Buenos Air
 
 You can come to me with a Figma file, a rough idea or a website that has stopped working. I design the layout, write the front-end and back-end, and launch the site on a server. I also fix bugs on sites that are already live.
 
-I work mostly with WordPress, PHP, Vue, Nuxt and React.
+I work mostly with WordPress, Shopify, PHP, Vue, Nuxt and React.
 
 <a href="https://t.me/grigoryboykov"><img src="./assets/btn-telegram.svg" height="44" alt="Message me on Telegram"></a>
 <a href="mailto:grigory.720li@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email me"></a>
@@ -45,14 +45,21 @@ I work mostly with WordPress, PHP, Vue, Nuxt and React.
       <p><a href="https://github.com/GrigoriiBoikov/greenmaf-woocommerce"><b>Screenshots and code</b></a></p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/GrigoriiBoikov/solmira-shopify"><img src="./assets/projects/solmira.webp" width="100%" alt="Solmira online store on desktop and mobile"></a>
+      <h3>Solmira</h3>
+      <p>My own jewelry store in Spain, with a second-set discount, a cart upsell and custom theme sections.</p>
+      <p><code>Shopify</code> <code>Liquid</code> <code>JavaScript</code> <code>CSS</code></p>
+      <p><a href="https://github.com/GrigoriiBoikov/solmira-shopify"><b>Screenshots and code</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/GrigoriiBoikov/litplit-woocommerce"><img src="./assets/projects/litplit.webp" width="100%" alt="LitPlit website on desktop and mobile"></a>
       <h3>LitPlit</h3>
       <p>Online store for artistic cast iron, with instant filters and search that forgives typos.</p>
       <p><code>WordPress</code> <code>WooCommerce</code> <code>PHP</code> <code>JavaScript</code></p>
       <p><a href="https://github.com/GrigoriiBoikov/litplit-woocommerce"><b>Screenshots and code</b></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/GrigoriiBoikov/techvet-elementor"><img src="./assets/projects/tekhvet.webp" width="100%" alt="Tekhvet website on desktop and mobile"></a>
       <h3>Tekhvet</h3>
@@ -60,6 +67,8 @@ I work mostly with WordPress, PHP, Vue, Nuxt and React.
       <p><code>WordPress</code> <code>Elementor</code> <code>WooCommerce</code> <code>PHP</code></p>
       <p><a href="https://github.com/GrigoriiBoikov/techvet-elementor"><b>Screenshots and code</b></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/GrigoriiBoikov/building-solutions-wordpress"><img src="./assets/projects/building-solutions.webp" width="100%" alt="Building Solutions website on desktop and mobile"></a>
       <h3>Building Solutions</h3>
@@ -67,8 +76,6 @@ I work mostly with WordPress, PHP, Vue, Nuxt and React.
       <p><code>WordPress</code> <code>ACF</code> <code>PHP</code> <code>JavaScript</code></p>
       <p><a href="https://github.com/GrigoriiBoikov/building-solutions-wordpress"><b>Screenshots and code</b></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/GrigoriiBoikov/friendly-center-wordpress"><img src="./assets/projects/friendly-center.webp" width="100%" alt="Friendly Center website on desktop and mobile"></a>
       <h3>Friendly Center</h3>
@@ -84,7 +91,7 @@ I work mostly with WordPress, PHP, Vue, Nuxt and React.
 - **WordPress:** custom themes, Elementor Pro, ACF Pro, WooCommerce stores, multilingual sites and catalog imports.
 - **Front-end:** Vue, Nuxt, React and Next.js, with smooth animation and layouts that match the Figma file.
 - **Back-end:** PHP, Laravel, MySQL, REST APIs, payments and forms.
-- **Shopify:** store setup and theme customization.
+- **Shopify:** store setup, theme customization, custom sections and cart features in Liquid and JavaScript.
 - **Bug fixes:** broken layouts, forms, payments, plugin conflicts, 5xx errors and hacked sites.
 - **Speed and servers:** PageSpeed work, server setup, migrations, domains, DNS, SSL and email.
 - **Design:** website and app layouts in Figma, from the first draft to a file ready for development.
@@ -99,7 +106,7 @@ I work mostly with WordPress, PHP, Vue, Nuxt and React.
 
 **Back-end and CMS**
 
-<img src="https://skillicons.dev/icons?i=wordpress,php,laravel,mysql,graphql,redis,python" alt="WordPress, PHP, Laravel, MySQL, GraphQL, Redis, Python">
+<img src="https://skillicons.dev/icons?i=wordpress,php,laravel,mysql,graphql,redis,python" alt="WordPress, PHP, Laravel, MySQL, GraphQL, Redis, Python"> <img src="./assets/icons/shopify.svg" height="48" alt="Shopify">
 
 **Servers and tools**
 
