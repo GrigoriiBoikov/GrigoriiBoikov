@@ -36,6 +36,31 @@ I work mostly with WordPress, PHP, Vue, Nuxt and React.
       <p><a href="https://shortstopty.com"><b>Live site</b></a> · <a href="https://github.com/GrigoriiBoikov/shortstopty-landing">Code</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/GrigoriiBoikov/greenmaf-woocommerce"><img src="./assets/projects/greenmaf.webp" width="100%" alt="Greenmaf website on desktop and mobile"></a>
+      <h3>Greenmaf</h3>
+      <p>Website and product catalogue for a playground equipment manufacturer. The cart works as a quote request.</p>
+      <p><code>WordPress</code> <code>WooCommerce</code> <code>PHP</code> <code>JavaScript</code></p>
+      <p><a href="https://github.com/GrigoriiBoikov/greenmaf-woocommerce"><b>Screenshots and code</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/GrigoriiBoikov/litplit-woocommerce"><img src="./assets/projects/litplit.webp" width="100%" alt="LitPlit website on desktop and mobile"></a>
+      <h3>LitPlit</h3>
+      <p>Online store for artistic cast iron, with instant filters and search that forgives typos.</p>
+      <p><code>WordPress</code> <code>WooCommerce</code> <code>PHP</code> <code>JavaScript</code></p>
+      <p><a href="https://github.com/GrigoriiBoikov/litplit-woocommerce"><b>Screenshots and code</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/GrigoriiBoikov/techvet-elementor"><img src="./assets/projects/tekhvet.webp" width="100%" alt="Tekhvet website on desktop and mobile"></a>
+      <h3>Tekhvet</h3>
+      <p>Corporate website and product catalogue for a manufacturer of feed additives.</p>
+      <p><code>WordPress</code> <code>Elementor</code> <code>WooCommerce</code> <code>PHP</code></p>
+      <p><a href="https://github.com/GrigoriiBoikov/techvet-elementor"><b>Screenshots and code</b></a></p>
+    </td>
+  </tr>
 </table>
 
 ## What I do
