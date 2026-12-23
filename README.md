@@ -22,14 +22,14 @@ I'm a senior full-stack web developer with 4+ years of experience. I build websi
       <h3>Davidson Detail</h3>
       <p>Website for a car detailing studio on Hilton Head Island, SC, with online booking and a contact form.</p>
       <p><code>Nuxt 3</code> <code>Vue 3</code> <code>SCSS</code> <code>PHP</code></p>
-      <p><a href="https://www.davidsondetail.com"><b>Live site</b></a> · <a href="https://github.com/GrigoryBoykov/davidsondetail-website">Code</a></p>
+      <p><a href="https://www.davidsondetail.com"><b>Live site</b></a> · <a href="https://github.com/GrigoriiBoikov/davidsondetail-website">Code</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://shortstopty.com"><img src="./assets/projects/shortstopty.webp" width="100%" alt="Shortstopty hiring landing page on desktop and mobile"></a>
       <h3>Shortstopty</h3>
       <p>Hiring landing page for a baseball brand. Applicants send a video, and it goes straight to Google Drive.</p>
       <p><code>Nuxt 3</code> <code>SCSS</code> <code>PHP</code> <code>Google Drive API</code></p>
-      <p><a href="https://shortstopty.com"><b>Live site</b></a> · <a href="https://github.com/GrigoryBoykov/shortstopty-landing">Code</a></p>
+      <p><a href="https://shortstopty.com"><b>Live site</b></a> · <a href="https://github.com/GrigoriiBoikov/shortstopty-landing">Code</a></p>
     </td>
   </tr>
 </table>
