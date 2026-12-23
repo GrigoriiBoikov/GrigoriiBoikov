@@ -8,7 +8,11 @@
   <img src="./assets/typing-light.svg" width="100%" alt="WordPress and WooCommerce sites. Vue, Nuxt, React and Next.js front-ends. Website and app design in Figma. Bug fixes, speed and servers.">
 </picture>
 
-I'm a senior full-stack web developer with 4+ years of experience. I build websites, online stores and landing pages for clients all over the world, and take each one from the Figma design to the live server. I also fix bugs on existing websites and servers. I'm also a senior designer and create website and app layouts in Figma.
+I'm Grigorii, a senior full-stack web developer and designer based in Buenos Aires. For more than 4 years I've been building websites, online stores and landing pages for clients all over the world.
+
+You can come to me with a Figma file, a rough idea or a website that has stopped working. I design the layout, write the front-end and back-end, and launch the site on a server. I also fix bugs on sites that are already live.
+
+I work mostly with WordPress, PHP, Vue, Nuxt and React.
 
 <a href="https://t.me/grigoryboykov"><img src="./assets/btn-telegram.svg" height="44" alt="Message me on Telegram"></a>
 <a href="mailto:grigory.720li@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email me"></a>
