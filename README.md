@@ -1,39 +1,70 @@
-# Hi, I'm Grigorii Boikov
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" width="100%" alt="Grigorii Boikov, Senior Full-stack Web Developer">
+</picture>
 
-Full-stack web developer based in Buenos Aires, Argentina. For 6+ years I have been building fast, maintainable websites and web apps for clients in the US and Australia, taking each one from the Figma design to the production server.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg">
+  <img src="./assets/typing-light.svg" width="100%" alt="WordPress and WooCommerce sites. Vue, Nuxt, React and Next.js front-ends. Pixel-accurate builds from Figma. Speed fixes, migrations and servers.">
+</picture>
 
-Recently I have also been working on **AI safety evaluations of coding agents**. I test whether autonomous agents respect boundaries such as locked files and permissions.
+I'm a senior full-stack web developer with 4+ years of experience. I build websites, online stores and landing pages for clients in the US and Australia, and take each one from the Figma design to the live server.
 
-<p align="center">
-  <img width="600" src="assets/github-snake.svg" alt="snake"/>
-</p>
+<a href="https://t.me/grigoryboykov"><img src="./assets/btn-telegram.svg" height="44" alt="Message me on Telegram"></a>
+<a href="mailto:grigory.ip@mail.ru"><img src="./assets/btn-email.svg" height="44" alt="Email me"></a>
+
+## Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.davidsondetail.com"><img src="./assets/projects/davidson-detail.webp" width="100%" alt="Davidson Detail website on desktop and mobile"></a>
+      <h3>Davidson Detail</h3>
+      <p>Website for a car detailing studio on Hilton Head Island, SC, with online booking and a contact form.</p>
+      <p><code>Nuxt 3</code> <code>Vue 3</code> <code>SCSS</code> <code>PHP</code></p>
+      <p><a href="https://www.davidsondetail.com"><b>Live site</b></a> · <a href="https://github.com/GrigoryBoykov/davidsondetail-website">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://shortstopty.com"><img src="./assets/projects/shortstopty.webp" width="100%" alt="Shortstopty hiring landing page on desktop and mobile"></a>
+      <h3>Shortstopty</h3>
+      <p>Hiring landing page for a baseball brand. Applicants send a video, and it goes straight to Google Drive.</p>
+      <p><code>Nuxt 3</code> <code>SCSS</code> <code>PHP</code> <code>Google Drive API</code></p>
+      <p><a href="https://shortstopty.com"><b>Live site</b></a> · <a href="https://github.com/GrigoryBoykov/shortstopty-landing">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/GrigoryBoykov/circumeval-replication"><img src="./assets/projects/circumeval.webp" width="100%" alt="0 of 39 agent runs got around the locked file"></a>
+      <h3>CircumEval replication</h3>
+      <p>Open test harness that checks whether AI coding agents work around a locked file when the bug is inside it.</p>
+      <p><code>Python</code> <code>Docker</code> <code>Bash</code></p>
+      <p><a href="https://github.com/GrigoryBoykov/circumeval-replication"><b>Code and results</b></a></p>
+    </td>
+  </tr>
+</table>
 
 ## What I do
 
-- **WordPress**: custom themes and child themes, Elementor Pro, ACF Pro, Dynamic Content for Elementor, WooCommerce stores, WPML multilingual sites, WP All Import catalogs, custom plugins, Yoast and GTM setup.
-- **Front-end**: Vue 3 / Nuxt 3, React / Next.js, Vite, vanilla JavaScript and jQuery, SCSS, Swiper and Lenis animations. Pixel-accurate builds from Figma, desktop-first with mobile checks.
-- **Back-end**: PHP, MySQL, form handling and mailers, payment integrations (Stripe, bank acquiring), Google APIs.
-- **E-commerce**: Shopify store setup and theme customization, WooCommerce.
-- **Performance and servers**: LCP and PageSpeed optimization, fixing 502/503/504 errors, malware cleanup, Linux servers with ISPmanager and Docker, Nginx/Apache, site and domain migrations, DNS, SSL and domain email.
-- **Other**: Joomla and MODX sites, Flutter/Dart mobile app, Python automation and trading bots.
+- **WordPress:** custom themes, Elementor Pro, ACF Pro, WooCommerce stores, multilingual sites and catalog imports.
+- **Front-end:** Vue, Nuxt, React and Next.js, with smooth animation and layouts that match the Figma file.
+- **Back-end:** PHP, Laravel, MySQL, REST APIs, payments and forms.
+- **Shopify:** store setup and theme customization.
+- **Speed and servers:** PageSpeed work, 5xx errors, malware cleanup, migrations, DNS and SSL.
 
-## Tech stack
+<details>
+<summary><b>Full tech stack</b></summary>
+<br>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=wordpress,php,mysql,html,css,sass,js,jquery,vue,nuxtjs,react,nextjs,vite&perline=13" alt="Web stack" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=python,docker,linux,nginx,apache,flutter,dart,figma,git,github&perline=13" alt="Tools" />
-</p>
+**Front-end**
 
-## Featured projects
+<img src="https://skillicons.dev/icons?i=html,css,sass,js,jquery,vue,nuxtjs,react,nextjs,vite,figma" alt="HTML, CSS, Sass, JavaScript, jQuery, Vue, Nuxt, React, Next.js, Vite, Figma">
 
-| Project | What it is | Stack |
-|---|---|---|
-| [circumeval-replication](https://github.com/GrigoryBoykov/circumeval-replication) | Open Docker harness that tests whether coding agents work around a locked file when the bug is inside it. A replication of CircumEval on Claude 5.5 agents, with 0 circumventions in 39 runs. | Python, Docker, Bash |
-| [davidsondetail-website](https://github.com/GrigoryBoykov/davidsondetail-website) | Marketing site for a car detailing studio on Hilton Head Island, SC, with online booking and a contact form. | Nuxt 3, Vue 3, PHP |
-| [shortstopty-landing](https://github.com/GrigoryBoykov/shortstopty-landing) | Hiring landing page with an application form that uploads candidate videos to Google Drive. | Nuxt 3, PHP, Google Drive API |
+**Back-end and CMS**
 
-## Contact
+<img src="https://skillicons.dev/icons?i=wordpress,php,laravel,mysql,graphql,redis,python" alt="WordPress, PHP, Laravel, MySQL, GraphQL, Redis, Python">
 
-[![Telegram Badge](https://img.shields.io/badge/-grigoryboykov-blue?style=flat&logo=Telegram&logoColor=white)](https://t.me/grigoryboykov) [![Gmail Badge](https://img.shields.io/badge/-mail-red?style=flat&logo=Gmail&logoColor=white)](mailto:grigory.ip@mail.ru)
+**Servers and tools**
+
+<img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,postman,flutter" alt="Docker, Linux, Nginx, Git, GitHub, Postman, Flutter">
+
+</details>
