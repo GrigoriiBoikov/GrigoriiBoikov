@@ -54,6 +54,22 @@ I work mostly with WordPress, Shopify, PHP, Vue, Nuxt and React.
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://shapefx.ca/"><img src="./assets/projects/shapefx.webp" width="100%" alt="ShapeFX website on desktop and mobile"></a>
+      <h3>ShapeFX</h3>
+      <p>Website for a massage training academy and studio in Canada, built on a custom theme.</p>
+      <p><code>WordPress</code> <code>ACF</code> <code>PHP</code> <code>JavaScript</code></p>
+      <p><a href="https://shapefx.ca/"><b>Live site</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://bowladesign.com.au/"><img src="./assets/projects/bowla-design.webp" width="100%" alt="Bowla Design website on desktop and mobile"></a>
+      <h3>Bowla Design</h3>
+      <p>Website for a fashion design house in Australia that takes brands from concept to collection.</p>
+      <p><code>WordPress</code> <code>JavaScript</code> <code>CSS</code></p>
+      <p><a href="https://bowladesign.com.au/"><b>Live site</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/GrigoriiBoikov/litplit-woocommerce"><img src="./assets/projects/litplit.webp" width="100%" alt="LitPlit website on desktop and mobile"></a>
       <h3>LitPlit</h3>
       <p>Online store for artistic cast iron, with instant filters and search that forgives typos.</p>
