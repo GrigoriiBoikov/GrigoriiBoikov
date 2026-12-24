@@ -38,11 +38,11 @@ I work mostly with WordPress, Shopify, PHP, Vue, Nuxt and React.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/GrigoriiBoikov/greenmaf-woocommerce"><img src="./assets/projects/greenmaf.webp" width="100%" alt="Greenmaf website on desktop and mobile"></a>
-      <h3>Greenmaf</h3>
-      <p>Website and product catalogue for a playground equipment manufacturer. The cart works as a quote request.</p>
-      <p><code>WordPress</code> <code>WooCommerce</code> <code>PHP</code> <code>JavaScript</code></p>
-      <p><a href="https://github.com/GrigoriiBoikov/greenmaf-woocommerce"><b>Screenshots and code</b></a></p>
+      <a href="https://shapefx.ca/"><img src="./assets/projects/shapefx.webp" width="100%" alt="ShapeFX website on desktop and mobile"></a>
+      <h3>ShapeFX</h3>
+      <p>Website for a massage training academy and studio in Canada, built on a custom theme.</p>
+      <p><code>WordPress</code> <code>ACF</code> <code>PHP</code> <code>JavaScript</code></p>
+      <p><a href="https://shapefx.ca/"><b>Live site</b></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/GrigoriiBoikov/solmira-shopify"><img src="./assets/projects/solmira.webp" width="100%" alt="Solmira online store on desktop and mobile"></a>
@@ -54,11 +54,11 @@ I work mostly with WordPress, Shopify, PHP, Vue, Nuxt and React.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://shapefx.ca/"><img src="./assets/projects/shapefx.webp" width="100%" alt="ShapeFX website on desktop and mobile"></a>
-      <h3>ShapeFX</h3>
-      <p>Website for a massage training academy and studio in Canada, built on a custom theme.</p>
-      <p><code>WordPress</code> <code>ACF</code> <code>PHP</code> <code>JavaScript</code></p>
-      <p><a href="https://shapefx.ca/"><b>Live site</b></a></p>
+      <a href="https://github.com/GrigoriiBoikov/greenmaf-woocommerce"><img src="./assets/projects/greenmaf.webp" width="100%" alt="Greenmaf website on desktop and mobile"></a>
+      <h3>Greenmaf</h3>
+      <p>Website and product catalogue for a playground equipment manufacturer. The cart works as a quote request.</p>
+      <p><code>WordPress</code> <code>WooCommerce</code> <code>PHP</code> <code>JavaScript</code></p>
+      <p><a href="https://github.com/GrigoriiBoikov/greenmaf-woocommerce"><b>Screenshots and code</b></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://bowladesign.com.au/"><img src="./assets/projects/bowla-design.webp" width="100%" alt="Bowla Design website on desktop and mobile"></a>
