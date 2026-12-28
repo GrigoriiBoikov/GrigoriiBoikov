@@ -102,6 +102,53 @@ I work mostly with WordPress, Shopify, PHP, Vue, Nuxt and React.
   </tr>
 </table>
 
+## Framer templates
+
+Website templates I designed and published on the Framer Marketplace.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://askew-template.framer.website"><img src="./assets/projects/framer-askew.webp" width="100%" alt="Askew website template on desktop and mobile"></a>
+      <h4>Askew</h4>
+      <p>Portfolio for designers and art directors.</p>
+      <p><a href="https://askew-template.framer.website"><b>Live demo</b></a> · <a href="https://www.framer.com/marketplace/templates/askew/">Marketplace</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://section-template.framer.website"><img src="./assets/projects/framer-section.webp" width="100%" alt="Section website template on desktop and mobile"></a>
+      <h4>Section</h4>
+      <p>Site for an architecture and interiors studio.</p>
+      <p><a href="https://section-template.framer.website"><b>Live demo</b></a> · <a href="https://www.framer.com/marketplace/templates/section/">Marketplace</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://layers-template.framer.website"><img src="./assets/projects/framer-layers.webp" width="100%" alt="Layers website template on desktop and mobile"></a>
+      <h4>Layers</h4>
+      <p>Designer portfolio styled like a Figma canvas.</p>
+      <p><a href="https://layers-template.framer.website"><b>Live demo</b></a> · <a href="https://www.framer.com/marketplace/templates/layers/">Marketplace</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://inhale-template.framer.website"><img src="./assets/projects/framer-inhale.webp" width="100%" alt="Inhale website template on desktop and mobile"></a>
+      <h4>Inhale</h4>
+      <p>Calm site for a therapist with a private practice.</p>
+      <p><a href="https://inhale-template.framer.website"><b>Live demo</b></a> · <a href="https://www.framer.com/marketplace/templates/inhale/">Marketplace</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://annual-template.framer.website"><img src="./assets/projects/framer-annual.webp" width="100%" alt="Annual website template on desktop and mobile"></a>
+      <h4>Annual</h4>
+      <p>Consulting site that reads like an annual report.</p>
+      <p><a href="https://annual-template.framer.website"><b>Live demo</b></a> · <a href="https://www.framer.com/marketplace/templates/annual/">Marketplace</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://runway-template.framer.website"><img src="./assets/projects/framer-runway.webp" width="100%" alt="Runway website template on desktop and mobile"></a>
+      <h4>Runway</h4>
+      <p>Fashion store with a bag ready for Shopify.</p>
+      <p><a href="https://runway-template.framer.website"><b>Live demo</b></a> · <a href="https://www.framer.com/marketplace/templates/runway/">Marketplace</a></p>
+    </td>
+  </tr>
+</table>
+
 ## What I do
 
 - **WordPress:** custom themes, Elementor Pro, ACF Pro, WooCommerce stores, multilingual sites and catalog imports.
