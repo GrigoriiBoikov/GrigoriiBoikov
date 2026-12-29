@@ -15,6 +15,7 @@ You can come to me with a Figma file, a rough idea or a website that has stopped
 I work mostly with WordPress, Shopify, PHP, Vue, Nuxt and React.
 
 <a href="https://t.me/grigoryboykov"><img src="./assets/btn-telegram.svg" height="44" alt="Message me on Telegram"></a>
+<a href="https://www.behance.net/grigoriiboikov"><img src="./assets/btn-behance.svg" height="44" alt="Portfolio on Behance"></a>
 <a href="mailto:grigory.720li@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email me"></a>
 
 ## Selected work
@@ -98,6 +99,39 @@ I work mostly with WordPress, Shopify, PHP, Vue, Nuxt and React.
       <p>Website for a family inclusive center. Requests from the forms go straight to the CRM.</p>
       <p><code>WordPress</code> <code>PHP</code> <code>JavaScript</code> <code>Figma design</code></p>
       <p><a href="https://github.com/GrigoriiBoikov/friendly-center-wordpress"><b>Screenshots and code</b></a></p>
+    </td>
+  </tr>
+</table>
+
+## Design concepts
+
+Websites I designed for my portfolio, with the art made from scratch. The full cases are on [Behance](https://www.behance.net/grigoriiboikov).
+
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <a href="https://www.behance.net/gallery/260612487/Klonk-a-toy-shop-where-every-page-is-a-marble-run"><img src="./assets/projects/concept-klonk.webp" width="100%" alt="Klonk website concept cover"></a>
+      <h4>Klonk</h4>
+      <p>Toy shop where every page is a marble run.</p>
+      <p><a href="https://www.behance.net/gallery/260612487/Klonk-a-toy-shop-where-every-page-is-a-marble-run"><b>See the case</b></a></p>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://www.behance.net/gallery/260613201/Quarter-a-tile-shop-website-laid-like-a-floor"><img src="./assets/projects/concept-quarter.webp" width="100%" alt="Quarter website concept cover"></a>
+      <h4>Quarter</h4>
+      <p>Tile shop laid out like a floor.</p>
+      <p><a href="https://www.behance.net/gallery/260613201/Quarter-a-tile-shop-website-laid-like-a-floor"><b>See the case</b></a></p>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://www.behance.net/gallery/260613433/Duvet-a-night-train-website-from-sunset-to-breakfast"><img src="./assets/projects/concept-duvet.webp" width="100%" alt="Duvet website concept cover"></a>
+      <h4>Duvet</h4>
+      <p>Night trains, from sunset to breakfast.</p>
+      <p><a href="https://www.behance.net/gallery/260613433/Duvet-a-night-train-website-from-sunset-to-breakfast"><b>See the case</b></a></p>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://www.behance.net/gallery/260613599/Elytra-a-beetle-museum-website-split-down-the-middle"><img src="./assets/projects/concept-elytra.webp" width="100%" alt="Elytra website concept cover"></a>
+      <h4>Elytra</h4>
+      <p>Beetle museum split down the middle.</p>
+      <p><a href="https://www.behance.net/gallery/260613599/Elytra-a-beetle-museum-website-split-down-the-middle"><b>See the case</b></a></p>
     </td>
   </tr>
 </table>
