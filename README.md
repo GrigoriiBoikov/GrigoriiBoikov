@@ -110,93 +110,58 @@ Websites and a web app I designed for my portfolio, with the art made from scrat
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/260758267/Lopside-a-pottery-shop-where-nothing-is-level"><img src="./assets/projects/concept-lopside.webp" width="100%" alt="Lopside concept cover"></a>
-      <h4>Lopside</h4>
-      <p>Pottery shop where nothing is level.</p>
-      <p><a href="https://www.behance.net/gallery/260758267/Lopside-a-pottery-shop-where-nothing-is-level"><b>See the case</b></a></p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/260758329/Strozza-a-pasta-bar-website-tied-with-one-spaghetti"><img src="./assets/projects/concept-strozza.webp" width="100%" alt="Strozza concept cover"></a>
-      <h4>Strozza</h4>
-      <p>Pasta bar tied together with one spaghetti.</p>
-      <p><a href="https://www.behance.net/gallery/260758329/Strozza-a-pasta-bar-website-tied-with-one-spaghetti"><b>See the case</b></a></p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/260758319/Dimmet-a-lamp-shop-that-gets-brighter-as-you-scroll"><img src="./assets/projects/concept-dimmet.webp" width="100%" alt="Dimmet concept cover"></a>
-      <h4>Dimmet</h4>
-      <p>Lamp shop that gets brighter as you scroll.</p>
-      <p><a href="https://www.behance.net/gallery/260758319/Dimmet-a-lamp-shop-that-gets-brighter-as-you-scroll"><b>See the case</b></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
       <a href="https://www.behance.net/gallery/260612487/Klonk-a-toy-shop-where-every-page-is-a-marble-run"><img src="./assets/projects/concept-klonk.webp" width="100%" alt="Klonk concept cover"></a>
       <h4>Klonk</h4>
       <p>Toy shop where every page is a marble run.</p>
       <p><a href="https://www.behance.net/gallery/260612487/Klonk-a-toy-shop-where-every-page-is-a-marble-run"><b>See the case</b></a></p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/260758271/Pfft-a-soda-shop-that-works-like-a-vending-machine"><img src="./assets/projects/concept-pfft.webp" width="100%" alt="Pfft concept cover"></a>
-      <h4>Pfft</h4>
-      <p>Soda shop that works like a vending machine.</p>
-      <p><a href="https://www.behance.net/gallery/260758271/Pfft-a-soda-shop-that-works-like-a-vending-machine"><b>See the case</b></a></p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/260758327/Tweedle-a-landing-page-for-a-pocket-synth"><img src="./assets/projects/concept-tweedle.webp" width="100%" alt="Tweedle concept cover"></a>
-      <h4>Tweedle</h4>
-      <p>Landing page for a pocket synth.</p>
-      <p><a href="https://www.behance.net/gallery/260758327/Tweedle-a-landing-page-for-a-pocket-synth"><b>See the case</b></a></p>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="25%" valign="top">
       <a href="https://www.behance.net/gallery/260613201/Quarter-a-tile-shop-website-laid-like-a-floor"><img src="./assets/projects/concept-quarter.webp" width="100%" alt="Quarter concept cover"></a>
       <h4>Quarter</h4>
       <p>Tile shop laid out like a floor.</p>
       <p><a href="https://www.behance.net/gallery/260613201/Quarter-a-tile-shop-website-laid-like-a-floor"><b>See the case</b></a></p>
     </td>
-    <td width="25%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://www.behance.net/gallery/260613433/Duvet-a-night-train-website-from-sunset-to-breakfast"><img src="./assets/projects/concept-duvet.webp" width="100%" alt="Duvet concept cover"></a>
       <h4>Duvet</h4>
       <p>Night trains, from sunset to breakfast.</p>
       <p><a href="https://www.behance.net/gallery/260613433/Duvet-a-night-train-website-from-sunset-to-breakfast"><b>See the case</b></a></p>
     </td>
-    <td width="25%" valign="top">
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
       <a href="https://www.behance.net/gallery/260613599/Elytra-a-beetle-museum-website-split-down-the-middle"><img src="./assets/projects/concept-elytra.webp" width="100%" alt="Elytra concept cover"></a>
       <h4>Elytra</h4>
       <p>Beetle museum split down the middle.</p>
       <p><a href="https://www.behance.net/gallery/260613599/Elytra-a-beetle-museum-website-split-down-the-middle"><b>See the case</b></a></p>
     </td>
-    <td width="25%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://www.behance.net/gallery/260758389/Thrum-a-festival-website-drawn-with-shaking-lines"><img src="./assets/projects/concept-thrum.webp" width="100%" alt="Thrum concept cover"></a>
       <h4>Thrum</h4>
       <p>Music festival drawn with shaking lines.</p>
       <p><a href="https://www.behance.net/gallery/260758389/Thrum-a-festival-website-drawn-with-shaking-lines"><b>See the case</b></a></p>
     </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://www.behance.net/gallery/260758321/Dibble-Row-a-seed-shop-that-grows-underground"><img src="./assets/projects/concept-dibble.webp" width="100%" alt="Dibble &amp; Row concept cover"></a>
       <h4>Dibble &amp; Row</h4>
       <p>Seed shop that grows underground.</p>
       <p><a href="https://www.behance.net/gallery/260758321/Dibble-Row-a-seed-shop-that-grows-underground"><b>See the case</b></a></p>
     </td>
-    <td width="25%" valign="top">
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
       <a href="https://www.behance.net/gallery/260758391/Skep-a-dashboard-for-beekeepers"><img src="./assets/projects/concept-skep.webp" width="100%" alt="Skep concept cover"></a>
       <h4>Skep</h4>
       <p>Dashboard for beekeepers.</p>
       <p><a href="https://www.behance.net/gallery/260758391/Skep-a-dashboard-for-beekeepers"><b>See the case</b></a></p>
     </td>
-    <td width="25%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://www.behance.net/gallery/260758397/Late-Bishop-a-chess-club-website-laid-out-on-a-board"><img src="./assets/projects/concept-bishop.webp" width="100%" alt="Late Bishop concept cover"></a>
       <h4>Late Bishop</h4>
       <p>Chess club laid out on a board.</p>
       <p><a href="https://www.behance.net/gallery/260758397/Late-Bishop-a-chess-club-website-laid-out-on-a-board"><b>See the case</b></a></p>
     </td>
-    <td width="25%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://www.behance.net/gallery/260758403/Larkhut-five-cabins-on-one-mountain"><img src="./assets/projects/concept-larkhut.webp" width="100%" alt="Larkhut concept cover"></a>
       <h4>Larkhut</h4>
       <p>Five cabins on one mountain.</p>
@@ -204,6 +169,7 @@ Websites and a web app I designed for my portfolio, with the art made from scrat
     </td>
   </tr>
 </table>
+
 
 ## Framer templates
 
