@@ -105,7 +105,38 @@ I work mostly with WordPress, Shopify, PHP, Vue, Nuxt and React.
 
 ## Design concepts
 
-Websites and a web app I designed for my portfolio, with the art made from scratch. The full cases are on [Behance](https://www.behance.net/grigoriiboikov).
+Websites and a web app I designed for my portfolio. The full cases are on [Behance](https://www.behance.net/grigoriiboikov).
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.behance.net/gallery/260785393/Hark-Underwater-Sound-Archive"><img src="./assets/projects/concept-hark.webp" width="100%" alt="Hark concept cover"></a>
+      <h4>Hark</h4>
+      <p>Underwater sound archive that runs like an old computer.</p>
+      <p><a href="https://www.behance.net/gallery/260785393/Hark-Underwater-Sound-Archive"><b>See the case</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.behance.net/gallery/260785465/Campion-Bell-Foundry-in-One-Ink"><img src="./assets/projects/concept-campion.webp" width="100%" alt="Campion concept cover"></a>
+      <h4>Campion</h4>
+      <p>Bell foundry printed in one ink on colored paper.</p>
+      <p><a href="https://www.behance.net/gallery/260785465/Campion-Bell-Foundry-in-One-Ink"><b>See the case</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.behance.net/gallery/260785399/Ostler-Theater-with-Stretching-Letters"><img src="./assets/projects/concept-ostler.webp" width="100%" alt="Ostler concept cover"></a>
+      <h4>Ostler</h4>
+      <p>Theater where the letters stretch to fit any box.</p>
+      <p><a href="https://www.behance.net/gallery/260785399/Ostler-Theater-with-Stretching-Letters"><b>See the case</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.behance.net/gallery/260785403/Nightjar-Sleeper-Train-from-Vienna-to-Rome"><img src="./assets/projects/concept-nightjar.webp" width="100%" alt="Nightjar concept cover"></a>
+      <h4>Nightjar</h4>
+      <p>Night train pasted together from torn photos.</p>
+      <p><a href="https://www.behance.net/gallery/260785403/Nightjar-Sleeper-Train-from-Vienna-to-Rome"><b>See the case</b></a></p>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
