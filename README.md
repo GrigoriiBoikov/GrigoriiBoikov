@@ -103,20 +103,20 @@ I work mostly with WordPress, Shopify, PHP, Vue, Nuxt and React.
   </tr>
 </table>
 
-## Design concepts
+## Websites I designed and built
 
-Websites and a web app I designed for my portfolio. The full cases are on [Behance](https://www.behance.net/grigoriiboikov).
+My own websites and a web app, design and development on Vue and WordPress. The full cases are on [Behance](https://www.behance.net/grigoriiboikov).
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.behance.net/gallery/260785393/Hark-Underwater-Sound-Archive"><img src="./assets/projects/concept-hark.webp" width="100%" alt="Hark concept cover"></a>
+      <a href="https://www.behance.net/gallery/260785393/Hark-Underwater-Sound-Archive"><img src="./assets/projects/design-hark.webp" width="100%" alt="Hark website cover"></a>
       <h4>Hark</h4>
       <p>Underwater sound archive that runs like an old computer.</p>
       <p><a href="https://www.behance.net/gallery/260785393/Hark-Underwater-Sound-Archive"><b>See the case</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.behance.net/gallery/260785465/Campion-Bell-Foundry-in-One-Ink"><img src="./assets/projects/concept-campion.webp" width="100%" alt="Campion concept cover"></a>
+      <a href="https://www.behance.net/gallery/260785465/Campion-Bell-Foundry-in-One-Ink"><img src="./assets/projects/design-campion.webp" width="100%" alt="Campion website cover"></a>
       <h4>Campion</h4>
       <p>Bell foundry printed in one ink on colored paper.</p>
       <p><a href="https://www.behance.net/gallery/260785465/Campion-Bell-Foundry-in-One-Ink"><b>See the case</b></a></p>
@@ -124,13 +124,13 @@ Websites and a web app I designed for my portfolio. The full cases are on [Behan
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.behance.net/gallery/260785399/Ostler-Theater-with-Stretching-Letters"><img src="./assets/projects/concept-ostler.webp" width="100%" alt="Ostler concept cover"></a>
+      <a href="https://www.behance.net/gallery/260785399/Ostler-Theater-with-Stretching-Letters"><img src="./assets/projects/design-ostler.webp" width="100%" alt="Ostler website cover"></a>
       <h4>Ostler</h4>
       <p>Theater where the letters stretch to fit any box.</p>
       <p><a href="https://www.behance.net/gallery/260785399/Ostler-Theater-with-Stretching-Letters"><b>See the case</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.behance.net/gallery/260785403/Nightjar-Sleeper-Train-from-Vienna-to-Rome"><img src="./assets/projects/concept-nightjar.webp" width="100%" alt="Nightjar concept cover"></a>
+      <a href="https://www.behance.net/gallery/260785403/Nightjar-Sleeper-Train-from-Vienna-to-Rome"><img src="./assets/projects/design-nightjar.webp" width="100%" alt="Nightjar website cover"></a>
       <h4>Nightjar</h4>
       <p>Night train pasted together from torn photos.</p>
       <p><a href="https://www.behance.net/gallery/260785403/Nightjar-Sleeper-Train-from-Vienna-to-Rome"><b>See the case</b></a></p>
@@ -141,19 +141,19 @@ Websites and a web app I designed for my portfolio. The full cases are on [Behan
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/260612487/Klonk-a-toy-shop-where-every-page-is-a-marble-run"><img src="./assets/projects/concept-klonk.webp" width="100%" alt="Klonk concept cover"></a>
+      <a href="https://www.behance.net/gallery/260612487/Klonk-a-toy-shop-where-every-page-is-a-marble-run"><img src="./assets/projects/design-klonk.webp" width="100%" alt="Klonk website cover"></a>
       <h4>Klonk</h4>
       <p>Toy shop where every page is a marble run.</p>
       <p><a href="https://www.behance.net/gallery/260612487/Klonk-a-toy-shop-where-every-page-is-a-marble-run"><b>See the case</b></a></p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/260613201/Quarter-a-tile-shop-website-laid-like-a-floor"><img src="./assets/projects/concept-quarter.webp" width="100%" alt="Quarter concept cover"></a>
+      <a href="https://www.behance.net/gallery/260613201/Quarter-a-tile-shop-website-laid-like-a-floor"><img src="./assets/projects/design-quarter.webp" width="100%" alt="Quarter website cover"></a>
       <h4>Quarter</h4>
       <p>Tile shop laid out like a floor.</p>
       <p><a href="https://www.behance.net/gallery/260613201/Quarter-a-tile-shop-website-laid-like-a-floor"><b>See the case</b></a></p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/260613433/Duvet-a-night-train-website-from-sunset-to-breakfast"><img src="./assets/projects/concept-duvet.webp" width="100%" alt="Duvet concept cover"></a>
+      <a href="https://www.behance.net/gallery/260613433/Duvet-a-night-train-website-from-sunset-to-breakfast"><img src="./assets/projects/design-duvet.webp" width="100%" alt="Duvet website cover"></a>
       <h4>Duvet</h4>
       <p>Night trains, from sunset to breakfast.</p>
       <p><a href="https://www.behance.net/gallery/260613433/Duvet-a-night-train-website-from-sunset-to-breakfast"><b>See the case</b></a></p>
@@ -161,19 +161,19 @@ Websites and a web app I designed for my portfolio. The full cases are on [Behan
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/260613599/Elytra-a-beetle-museum-website-split-down-the-middle"><img src="./assets/projects/concept-elytra.webp" width="100%" alt="Elytra concept cover"></a>
+      <a href="https://www.behance.net/gallery/260613599/Elytra-a-beetle-museum-website-split-down-the-middle"><img src="./assets/projects/design-elytra.webp" width="100%" alt="Elytra website cover"></a>
       <h4>Elytra</h4>
       <p>Beetle museum split down the middle.</p>
       <p><a href="https://www.behance.net/gallery/260613599/Elytra-a-beetle-museum-website-split-down-the-middle"><b>See the case</b></a></p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/260758389/Thrum-a-festival-website-drawn-with-shaking-lines"><img src="./assets/projects/concept-thrum.webp" width="100%" alt="Thrum concept cover"></a>
+      <a href="https://www.behance.net/gallery/260758389/Thrum-a-festival-website-drawn-with-shaking-lines"><img src="./assets/projects/design-thrum.webp" width="100%" alt="Thrum website cover"></a>
       <h4>Thrum</h4>
       <p>Music festival drawn with shaking lines.</p>
       <p><a href="https://www.behance.net/gallery/260758389/Thrum-a-festival-website-drawn-with-shaking-lines"><b>See the case</b></a></p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/260758321/Dibble-Row-a-seed-shop-that-grows-underground"><img src="./assets/projects/concept-dibble.webp" width="100%" alt="Dibble &amp; Row concept cover"></a>
+      <a href="https://www.behance.net/gallery/260758321/Dibble-Row-a-seed-shop-that-grows-underground"><img src="./assets/projects/design-dibble.webp" width="100%" alt="Dibble &amp; Row website cover"></a>
       <h4>Dibble &amp; Row</h4>
       <p>Seed shop that grows underground.</p>
       <p><a href="https://www.behance.net/gallery/260758321/Dibble-Row-a-seed-shop-that-grows-underground"><b>See the case</b></a></p>
@@ -181,19 +181,19 @@ Websites and a web app I designed for my portfolio. The full cases are on [Behan
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/260758391/Skep-a-dashboard-for-beekeepers"><img src="./assets/projects/concept-skep.webp" width="100%" alt="Skep concept cover"></a>
+      <a href="https://www.behance.net/gallery/260758391/Skep-a-dashboard-for-beekeepers"><img src="./assets/projects/design-skep.webp" width="100%" alt="Skep website cover"></a>
       <h4>Skep</h4>
       <p>Dashboard for beekeepers.</p>
       <p><a href="https://www.behance.net/gallery/260758391/Skep-a-dashboard-for-beekeepers"><b>See the case</b></a></p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/260758397/Late-Bishop-a-chess-club-website-laid-out-on-a-board"><img src="./assets/projects/concept-bishop.webp" width="100%" alt="Late Bishop concept cover"></a>
+      <a href="https://www.behance.net/gallery/260758397/Late-Bishop-a-chess-club-website-laid-out-on-a-board"><img src="./assets/projects/design-bishop.webp" width="100%" alt="Late Bishop website cover"></a>
       <h4>Late Bishop</h4>
       <p>Chess club laid out on a board.</p>
       <p><a href="https://www.behance.net/gallery/260758397/Late-Bishop-a-chess-club-website-laid-out-on-a-board"><b>See the case</b></a></p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/260758403/Larkhut-five-cabins-on-one-mountain"><img src="./assets/projects/concept-larkhut.webp" width="100%" alt="Larkhut concept cover"></a>
+      <a href="https://www.behance.net/gallery/260758403/Larkhut-five-cabins-on-one-mountain"><img src="./assets/projects/design-larkhut.webp" width="100%" alt="Larkhut website cover"></a>
       <h4>Larkhut</h4>
       <p>Five cabins on one mountain.</p>
       <p><a href="https://www.behance.net/gallery/260758403/Larkhut-five-cabins-on-one-mountain"><b>See the case</b></a></p>
@@ -204,7 +204,7 @@ Websites and a web app I designed for my portfolio. The full cases are on [Behan
 
 ## Framer templates
 
-Website templates I designed and published on the Framer Marketplace.
+Website templates I designed, built and published on the Framer Marketplace.
 
 <table>
   <tr>
